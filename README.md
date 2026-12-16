@@ -10,5 +10,5 @@ i am homosexual and gender incongruent (ftm)
   </div>
 
   <div align="center">
-  masterpiece made by pum ty :heart:
+  masterpiece made by <a href="https://github.com/Verycute0pupp">pum</a> ty :heart:
   </div>
